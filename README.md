@@ -1,5 +1,5 @@
 # BTL_pttkht_nhom7
-BTL thiet ke he thong nhom 
+BTL thiet ke he thong nhom 7
 
 # BÀI TẬP LỚN - PHÂN TÍCH THIẾT KẾ HỆ THỐNG
 
@@ -9,7 +9,7 @@ BTL thiet ke he thong nhom
 - Repository: BTL_pttkht_nhom7
 
 ## 2. Giới thiệu đề tài
-Đây là nơi lưu trữ tài liệu và sản phẩm thực hiện bài tập lớn của nhóm 7 trong môn học Phân tích thiết kế hệ thống.
+chưa có
 
 ## 3. Nội dung thực hiện
 - Khảo sát và phân tích yêu cầu hệ thống.
@@ -32,7 +32,11 @@ BTL thiet ke he thong nhom
 - design: Thiết kế giao diện.
 
 ## 5. Thành viên nhóm
-(Cập nhật danh sách thành viên tại đây)
+1	Nguyễn Anh Tú	          25A1001D0360
+2	Nguyễn Minh Quân	      25A1001D0298
+3	Phạm Nguyễn Xuân Trường	25A1001D0355
+4	Trương Tuấn Vũ	        25A1001D0400
+5	Trần Ngọc Viễn	        25A1001D0387
 
 ## 6. Tiến độ thực hiện
-(Cập nhật tiến độ thực hiện bài tập lớn tại đây)
+chưa có 
