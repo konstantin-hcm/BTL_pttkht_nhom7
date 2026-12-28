@@ -32,11 +32,11 @@ chưa có
 - design: Thiết kế giao diện.
 
 ## 5. Thành viên nhóm
-1	Nguyễn Anh Tú	          25A1001D0360
-2	Nguyễn Minh Quân	      25A1001D0298
-3	Phạm Nguyễn Xuân Trường	25A1001D0355
-4	Trương Tuấn Vũ	        25A1001D0400
-5	Trần Ngọc Viễn	        25A1001D0387
+-1	Nguyễn Anh Tú	          25A1001D0360
+-2	Nguyễn Minh Quân	      25A1001D0298
+-3	Phạm Nguyễn Xuân Trường	25A1001D0355
+-4	Trương Tuấn Vũ	        25A1001D0400
+-5	Trần Ngọc Viễn	        25A1001D0387
 
 ## 6. Tiến độ thực hiện
 chưa có 
